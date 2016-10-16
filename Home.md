@@ -45,3 +45,5 @@ To deploy the project on your PC do next steps:
 * Execute "insert.sql" script in SQL Management Studio;
 * Find "App.config" file in "RestaurantManagementClientApp" and type your connection string;
 
+**Login and password you can find in "Login&Password.txt" file.
+
