@@ -27,3 +27,6 @@ This system is very helpfull for cashers and managers in restaurant.
 * View menu information(changing it);
 * View sale's report;
 * Open report in Excel;
+
+## Class diagram
+
