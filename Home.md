@@ -39,7 +39,6 @@ This system is very helpfull for cashers and managers in restaurant.
 To deploy the project on your PC do next steps:
 * Clone repository to your PC;
 * Create DB with name "Restaurant" in SQL Management Studio;
-* Open solution in MS Visual Studio and find "Scripts" folder in solution explorer;
 * Execute "create.sql" script in SQL Management Studio;
 * Execute "procs.sql" script in SQL Management Studio;
 * Execute "insert.sql" script in SQL Management Studio;
